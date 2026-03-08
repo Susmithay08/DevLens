@@ -11,7 +11,7 @@ Enter any GitHub username → repo quality scores, language breakdown, commit co
 ![Preview](6.png)
 
 ---
-FRONTEND_URL = 
+FRONTEND_URL = https://devlens-1.onrender.com
 
 ## Features
 - Per-repo quality scoring across 6 dimensions: README, docs, activity, community, structure, output
